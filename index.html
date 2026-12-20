@@ -3,154 +3,94 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CV — Haytham ZYADNI</title>
+  <meta name="theme-color" content="#10253b">
+  <title>Haytham ZYADNI | CV en ligne</title>
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-  <header id="accueil">
-    <figure class="photo-profil">
-      <img src="avatar.jpg" alt="Photo de Haytham ZYADNI">
-      <figcaption>Haytham ZYADNI</figcaption>
-    </figure>
-
-    <h1>Haytham ZYADNI</h1>
-    <p>Étudiant en Génie Biomédical — UM6SS / ESM6ISS (Dakhla)</p>
-
-    <tr>
-      <a href="#apropos">À propos</a> |
-      <a href="#competences">Compétences</a> |
-      <a href="#parcours">Parcours</a> |
-      <a href="#projets">Projets</a> |
-      <a href="#langues">Langues</a> |
-      <a href="#loisirs">Loisirs</a> |
-      <a href="#contact">Contact</a>
-    </tr>
-
-    <p><a href="documents/cv.pdf" download>Télécharger mon CV (PDF)</a></p>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#accueil" aria-label="Haytham ZYADNI, accueil">HZ<span>.</span></a>
+      <nav aria-label="Navigation principale">
+        <a href="#apropos">Profil</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
-
   <main>
-    <section id="apropos">
-      <h2>À propos</h2>
-      <p>
-        Étudiant en Génie Biomédical issu d'un parcours en génie électrique (EST).
-        Je m'intéresse à la maintenance hospitalière et à l'imagerie médicale.
-      </p>
-    </section>
-
-    <hr>
-
-    <section id="competences">
-      <h2>Compétences</h2>
-      <dl>
-        <dt>Génie biomédical</dt>
-        <dd>Maintenance préventive et suivi des équipements médicaux.</dd>
-
-        <dt>Électronique &amp; Simulation</dt>
-        <dd>Proteus Design Suite et MATLAB/Simulink.</dd>
-
-        <dt>Réseaux &amp; Web</dt>
-        <dd>Cisco Packet Tracer (VLSM, Routage), HTML et CSS.</dd>
-      </dl>
-    </section>
-
-    <hr>
-
-    <section id="parcours">
-      <h2>Formation et expériences</h2>
-      <dl>
-        <dt>En cours — ESM6ISS / UM6SS</dt>
-        <dd>Cycle ingénieur en Génie Biomédical (Dakhla).</dd>
-
-        <dt>08/2026 – 09/2026 — Hôpital militaire Hassan 2 -LAAYOUNE</dt>
-        <dd>Stage au service biomédical </dd>
-
-        <dt>04/2025 – 06/2025 — Conserveries RIO DE ORO</dt>
-        <dd>Stage technique en électrotechnique et remise en état d'armoires.</dd>
-
-        <dt>07/2024 – 08/2024 — SARGUS (EST)</dt>
-        <dd>Stage d'initiation en électronique et systèmes.</dd>
-      </dl>
-    </section>
-
-    <hr>
-
-    <section id="projets">
-      <h2>Projets</h2>
-      <div class="grille">
-        <article class="carte">
-          <h3>Projets électroniques &amp; Arduino</h3>
-          <p>Conception de montages avec capteurs, acquisition de signaux et prototypage sur cartes Arduino.</p>
-          <p><strong>Outils :</strong> Arduino, capteurs, Proteus Design Suite.</p>
-        </article>
-
-        <article class="carte">
-          <h3>Réseau VLSM / NAT — Packet Tracer</h3>
-          <p>Découpage en sous-réseaux VLSM, configuration du NAT statique et tests de routage entre segments.</p>
-          <p><strong>Outils :</strong> Cisco Packet Tracer, IOS.</p>
-        </article>
+    <section class="hero" id="accueil" aria-labelledby="nom">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="dot"></span> CV EN LIGNE</p>
+        <h1 id="nom">Haytham <span>ZYADNI</span></h1>
+        <p class="subtitle">Étudiant en génie biomédical</p>
+        <p class="location">ESM6ISS / UM6SS · Dakhla</p>
+        <div class="actions">
+          <a class="button primary" href="#contact">Me contacter</a>
+          <button class="button secondary" type="button" onclick="window.print()">Imprimer / PDF</button>
+        </div>
       </div>
+      <div class="portrait"><img src="images/avatar.jpg" alt="Portrait de Haytham ZYADNI"></div>
     </section>
-
-    <hr>
-
-    <section id="langues">
-      <h2>Langues</h2>
-      <dl>
-        <dt>Arabe</dt>
-        <dd>Langue maternelle.</dd>
-
-        <dt>Français</dt>
-        <dd>Niveau avancé (C1)</dd>
-
-        <dt>Anglais</dt>
-        <dd>Niveau avancé (C1).</dd>
-      </dl>
-    </section>
-
-    <hr>
-
-    <section id="loisirs">
-      <h2>Centres d'intérêt</h2>
-      <dl>
-        <dt>Sport</dt>
-        <dd>Football.</dd>
-		<dd>Volleyball.</dd>
-		<dd>Billiardo.</dd>
-
-        <dt>Logiciels maitrisés</dt>
-        <dd>Adobe</dd>
-		<dd>Office</dd>
-      </dl>
-    </section>
-
-    <hr>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>E-mail : <a href="mailto:haytham.zyadni15@gmail.com">haytham.zyadni15@gmail.com</a></p>
-
-      <form action="mailto:haytham.zyadni15@gmail.com" method="post" enctype="text/plain">
-        <label for="nom">Nom</label>
-        <input id="nom" name="nom" type="text" required>
-
-        <label for="email">E-mail</label>
-        <input id="email" name="email" type="email" required>
-
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="3" required></textarea>
-
-        <button type="submit">Envoyer</button>
-      </form>
+    <div class="content">
+      <div class="main-column">
+        <section class="panel" id="apropos">
+          <p class="section-label">01 / PROFIL</p>
+          <h2>À propos</h2>
+          <p>Étudiant en génie biomédical issu d’un parcours en génie électrique (EST), je m’intéresse à la maintenance hospitalière et à l’imagerie médicale.</p>
+        </section>
+        <section class="panel" id="parcours">
+          <p class="section-label">02 / PARCOURS</p>
+          <h2>Formation et expériences</h2>
+          <div class="timeline">
+            <article><p class="date">En cours</p><h3>Cycle ingénieur en génie biomédical</h3><p>ESM6ISS / UM6SS · Dakhla</p></article>
+            <article><p class="date">Août – Septembre 2026</p><h3>Stage au service biomédical</h3><p>Hôpital militaire Hassan II · Laâyoune</p></article>
+            <article><p class="date">Avril – Juin 2025</p><h3>Stage technique en électrotechnique</h3><p>Conserveries RIO DE ORO · Remise en état d’armoires électriques.</p></article>
+            <article><p class="date">Juillet – Août 2024</p><h3>Stage d’initiation en électronique</h3><p>SARGUS (EST) · Électronique et systèmes.</p></article>
+          </div>
+        </section>
+        <section class="panel" id="projets">
+          <p class="section-label">03 / RÉALISATIONS</p>
+          <h2>Projets</h2>
+          <div class="project-grid">
+            <article class="project"><h3>Électronique &amp; Arduino</h3><p>Conception de montages avec capteurs, acquisition de signaux et prototypage sur cartes Arduino.</p><div class="tags"><span>Arduino</span><span>Proteus</span></div></article>
+            <article class="project"><h3>Réseau VLSM / NAT</h3><p>Découpage en sous-réseaux VLSM, configuration du NAT statique et tests de routage entre segments.</p><div class="tags"><span>Packet Tracer</span><span>IOS</span></div></article>
+          </div>
+        </section>
+      </div>
+      <aside class="side-column" aria-label="Informations complémentaires">
+        <section class="panel" id="competences">
+          <p class="section-label">TECHNIQUE</p>
+          <h2>Compétences</h2>
+          <div class="skill"><h3>Génie biomédical</h3><p>Maintenance préventive et suivi des équipements médicaux.</p></div>
+          <div class="skill"><h3>Électronique &amp; simulation</h3><p>Proteus Design Suite, MATLAB / Simulink.</p></div>
+          <div class="skill"><h3>Réseaux &amp; web</h3><p>Cisco Packet Tracer, VLSM, routage, HTML et CSS.</p></div>
+          <div class="skill"><h3>Logiciels</h3><p>Adobe, Microsoft Office.</p></div>
+        </section>
+        <section class="panel" id="langues">
+          <p class="section-label">COMMUNICATION</p>
+          <h2>Langues</h2>
+          <ul class="language-list">
+            <li><span>Arabe</span><strong>Maternel</strong></li>
+            <li><span>Français</span><strong>C1</strong></li>
+            <li><span>Anglais</span><strong>C1</strong></li>
+            <li><span>Allemand</span><strong>B1</strong></li>
+          </ul>
+        </section>
+        <section class="panel" id="loisirs">
+          <p class="section-label">PERSONNEL</p>
+          <h2>Centres d’intérêt</h2>
+          <div class="tags"><span>Football</span><span>Volleyball</span><span>Billiard</span></div>
+        </section>
+      </aside>
+    </div>
+    <section class="contact" id="contact">
+      <div><p class="eyebrow">CONTACT</p><h2>Parlons de votre projet</h2><p>Pour toute opportunité de stage ou de collaboration.</p></div>
+      <a class="button primary" href="mailto:haytham.zyadni15@gmail.com">Envoyer un e-mail</a>
     </section>
   </main>
-
-  <footer>
-    <p>Haytham ZYADNI — CV en ligne</p>
-  </footer>
-
+  <footer>Haytham ZYADNI · CV en ligne</footer>
 </body>
-
 </html>
